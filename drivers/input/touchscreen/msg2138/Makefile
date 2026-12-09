@@ -1,0 +1,1 @@
+obj-$(CONFIG_TOUCHSCREEN_MSG2138) += msg2133_ts.o

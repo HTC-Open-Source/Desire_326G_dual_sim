@@ -1,0 +1,32 @@
+/*
+* Copyright (C) 2013 Spreadtrum Communication Incorporated
+*               http://www.spreadtrum.com/
+*
+* This program is free software; you can redistribute it and/or modify
+* it under the terms of the GNU General Public License version 2 as
+* published by the Free Software Foundation.
+*/
+
+/include/ "sprd-scx35_sp7731gea.dts"
+
+
+/ {
+	 sprd_thermal {
+		compatible = "sprd,sprd-thermal";
+		id = <0>;
+		interrupts = <0 26 0x0>;
+		reg = <0xf5260000 0x1000>;
+		trip_points_active = <65 69 95 110>;
+		trip_points_lowoff =  <0 57 61 80>;
+		trip_points_critical = <110>;
+		trip_num = <5>;
+	};
+	sprd_cpu_cooling{
+		compatible = "sprd,sprd-cpu-cooling";
+		id = <0>;
+		max_freq = <1300000 1200000 1000000 768000>;
+		max_core = <4 4 4 1>;
+		state_num = <4>;
+	};
+
+};
